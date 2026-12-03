@@ -11,8 +11,8 @@ import org.json.JSONObject
 
 class MainActivity : Activity() {
 
-    // TROQUE pelo endereço do seu servidor (ex: ws://192.168.0.10:8080)
-    private val SERVER = "ws://SEU_SERVIDOR:8080"
+    // TROQUE pelo endereço do seu servidor (ex: ws://127.0.0.1:3000
+    private val SERVER = "ws://127.0.0.1:3000"
 
     private val client = OkHttpClient()
     private var ws: WebSocket? = null
